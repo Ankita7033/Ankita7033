@@ -197,16 +197,62 @@ In the last year I went from building applied ML pipelines to writing a hardware
 
 ---
 
-## 🧭 Up Next
+## Technical Stack
 
-Projects I'm building next, and a research direction I'm exploring.
+| Area | Tools |
+|---|---|
+| **Languages** | Python, C, C++, SQL, JavaScript |
+| **ML / Research** | PyTorch, Scikit-learn, GNNs, causal inference, continual learning, survival analysis |
+| **Systems** | Linux cgroups v2, perf_event_open, Intel RAPL, Docker, Kubernetes |
+| **Backend / Data** | FastAPI, Node.js, PostgreSQL, Supabase, SQLite |
+| **Frontend** | React, Tailwind CSS, Leaflet.js |
+
+## Problem Solving and DSA
+
+I practice DSA continuously alongside research and project work, across three platforms. Focus areas: Graphs, DP, Greedy, Trees and Binary Search.
+
+| Platform | Use | Profile |
+|---|---|---|
+| **Codeforces** | Contest practice and rated problem solving | [![Codeforces](https://img.shields.io/badge/Codeforces-AnkitaMaji-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/AnkitaMaji) |
+| **GeeksforGeeks** | Topic-wise DSA practice and interview prep | [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-YOUR_GFG_USERNAME-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/YOUR_GFG_USERNAME/) |
+| **Codolio** | Unified activity tracker across all platforms | [![Codolio](https://img.shields.io/badge/Codolio-YOUR_CODOLIO_USERNAME-6C47FF?style=flat-square)](https://codolio.com/profile/YOUR_CODOLIO_USERNAME) |
+
+Codeforces submissions sync to this GitHub account automatically through a pipeline I built (GitHub Actions + submission capture), so DSA work also shows up in the contribution graph and streak below.
+
+<!-- Optional: once you have the numbers, add a line such as:
+**Solved so far:** XXX on Codeforces · XXX on GFG · XXX total on Codolio -->
+
+[Codeforces → GitHub sync repo](ADD-SYNC-REPO-LINK)
+
+## GitHub Activity
+
+<div align="center">
+
+<img height="170" src="https://streak-stats.demolab.com/?user=Ankita7033&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Ankita7033&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub stats" />
+
+<br>
+
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ankita7033&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+
+</div>
+
+## Open Source
+
+Contributing to MLflow, pandas and ONNX, with bug fixes backed by regression tests.
+
+## Up Next
 
 | Project | Area |
 |---|---|
-| **Agentic AI system** | Agents / applied AI |
-| **Berth** | DSA project |
-| **VRAM scheduler** | GPU memory scheduling for multi-model inference |
-| **Error-budget analytics engine** | DSA / reliability engineering |
-| **Crash-consistency-tested LSM storage engine** | Storage systems |
+| Agentic AI system | Applied AI / agents |
+| Berth | DSA |
+| VRAM scheduler | GPU memory scheduling for multi-model inference |
+| Error-budget analytics engine | DSA / reliability engineering |
+| Crash-consistency-tested LSM storage engine | Storage systems |
 
-🧪 **Research direction:** how distributed AI agents can enable comprehensive discovery of biological insight at scale.
+**Research direction:** how distributed AI agents can enable comprehensive discovery of biological insight at scale.
+
+## Writing
+
+Technical write-ups on ML systems and architecture on [Medium](https://medium.com/@ankitamaji7033), [dev.to](https://dev.to/ankita_maji_edf930db9b4b5) and [Hashnode](https://hashnode.com/@ankitamaji).
