@@ -199,7 +199,7 @@ I practice DSA continuously alongside research and project work, across four pla
 | Platform | Use | Profile |
 |---|---|---|
 | **Codeforces** | Contest practice and rated problem solving | [![Codeforces](https://img.shields.io/badge/Codeforces-AnkitaMaji-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/AnkitaMaji) |
-| **LeetCode** | Interview-focused problem solving | [![LeetCode](https://img.shields.io/badge/LeetCode-YOUR_LEETCODE_USERNAME-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/Ankita_Maji/) |
+| **LeetCode** | Interview-focused problem solving | [![LeetCode](https://img.shields.io/badge/LeetCode-Ankita_Maji-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/Ankita_Maji/) |
 | **GeeksforGeeks** | Topic-wise DSA practice and interview prep | [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-ankitama5noe-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/ankitama5noe) |
 | **Codolio** | Unified activity tracker across all platforms | [![Codolio](https://img.shields.io/badge/Codolio-Ankita7033-6C47FF?style=flat-square)](https://codolio.com/profile/Ankita7033) |
 
