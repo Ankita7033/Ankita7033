@@ -4,7 +4,7 @@
 
 ### AI/ML Engineer · Systems Researcher · Builder
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+ML+systems+where+correctness+is+non-negotiable;From+Linux+kernel+interfaces+to+clinical+EHR+pipelines;Hardware-profiled+schedulers+%7C+Causal+ML+%7C+Continual+learning;Currently%3A+1+paper+published+%2B+1+accepted+%2B+3+under+review+%2B+patents" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=900&lines=Building+ML+systems+where+correctness+is+non-negotiable;From+Linux+kernel+interfaces+to+clinical+EHR+pipelines;Hardware-profiled+schedulers+%7C+Causal+ML+%7C+Continual+learning;Research%3A+1+published+%7C+1+accepted+%7C+3+under+review+%7C+2+patents" alt="Typing SVG" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankitamaji2010)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ankitamaji7033)
@@ -119,11 +119,8 @@ In the last year I went from building applied ML pipelines to writing a hardware
 `Python` `C` `Linux cgroups v2` `Intel RAPL` `perf_event_open` `SQLite` `Docker` `Kubernetes`
 &nbsp;![Paper Status](https://img.shields.io/badge/Paper-Published%20%C2%B7%20Scopus--indexed-brightgreen?style=flat-square)
 
-- **75% reduction in P99 tail latency** (12,738ms → 3,178ms) via a hardware-counter-profiled **6×6 interference matrix** used as an admission control primitive, measured with `perf_event_open()` on real hardware
-- **Zero task starvation** (vs. 6.3% baseline) and **86% energy efficiency gain** (631 → 1,171 tasks/Wh) via Intel RAPL feedback wired into cgroups v2 DVFS throttling
-- Authored an **online ML workload classifier** (nearest-centroid + EW centroid updates) achieving **perfect classification accuracy** across 6 disaster-domain workload classes, with zero training data required
-- Reproducible benchmark harness: 5 schedulers × 7 metrics × 5 arrival patterns, 63 unit tests, SSE-driven live telemetry dashboard, Docker/Kubernetes DaemonSet deployment
-- First-author paper, **published and indexed in Scopus** · *Sep 2025 – Feb 2026*
+- A Linux userspace scheduler that uses a hardware-counter-profiled 6×6 interference matrix for admission control and Intel RAPL feedback for energy-aware throttling.
+- Cuts P99 tail latency by 75% (12,738 ms → 3,178 ms) with zero task starvation and 86% better energy efficiency, measured on real hardware.
 
 **[📦 Repo](https://github.com/Ankita7033/MOSAIC)**
 
@@ -136,9 +133,8 @@ In the last year I went from building applied ML pipelines to writing a hardware
 `Python` `PyTorch` `Causal Graphs (CDAG)` `GNN` `CMDP`
 &nbsp;![Paper Status](https://img.shields.io/badge/Paper-Accepted%20%40%20ICDT%202026-brightgreen?style=flat-square)
 
-- Causal drift attribution (CDAG + GNN) paired with a cost-constrained retraining policy (CMDP) for continually deployed ML systems
-- Evaluated under a preregistered protocol on a synthetic benchmark, Split-MNIST and Elec2
-- Designed the main architecture; second author
+- A system that works out *why* a deployed model drifted (CDAG + GNN), then uses a cost-constrained policy (CMDP) to decide whether retraining is worth it.
+- Evaluated under a preregistered protocol on a synthetic benchmark, Split-MNIST and Elec2.
 
 **[📦 Repo](https://github.com/CANDENCE-v6/CADENCE)**
 
@@ -151,10 +147,10 @@ In the last year I went from building applied ML pipelines to writing a hardware
 `Python` `PyTorch` `CREMA-D` `UTD-MHAD`
 &nbsp;![Paper Status](https://img.shields.io/badge/Paper-Under%20Review-blue?style=flat-square)
 
-- Studies training-time feature-scale effects on modality contribution in multimodal learning, on synthetic data, CREMA-D and UTD-MHAD
-- First-author paper
+- A multimodal learning study that separates the forward-pass and gradient effects of feature scale on how much each modality contributes.
+- Tested on synthetic data and two real datasets, CREMA-D and UTD-MHAD.
 
-**[📦 Repo](ADD-REPO-LINK)**
+**[📦 Repo](https://github.com/Ankita7033/Modality-Collapse)**
 
 ---
 
@@ -165,9 +161,10 @@ In the last year I went from building applied ML pipelines to writing a hardware
 `Python` `PyTorch` `Permuted MNIST` `Rotated MNIST`
 &nbsp;![Paper Status](https://img.shields.io/badge/Paper-Under%20Review-blue?style=flat-square)
 
-- Matched-step-size study separating weight-norm growth from update geometry in loss of plasticity
+- A continual-learning study testing whether loss of plasticity comes from weight-norm growth or from the geometry of updates, with step size held fixed.
+- Run on permuted and rotated MNIST to isolate each effect.
 
-**[📦 Repo](ADD-REPO-LINK)**
+**[📦 Repo](https://github.com/Ankita7033/Directional-Plasticity)**
 
 ---
 
@@ -178,22 +175,10 @@ In the last year I went from building applied ML pipelines to writing a hardware
 `Python` `PyTorch` `Scikit-learn` `Pandas` `NumPy` `UMAP` `Lifelines` `MIMIC-IV`
 &nbsp;![Paper](https://img.shields.io/badge/Paper-Under%20Review-blue?style=flat-square)
 
-- Progression-aware subtyping framework on longitudinal MIMIC-IV EHR data, modeling patient trajectories across multiple temporal scales
-- **DTW-attention alignment + GNN-based phenotype fusion** outperforms static K-Means with a **silhouette score of 0.41**
-- Clinically validated subtypes via **Kaplan–Meier survival analysis**, revealing differential complication risk and treatment response patterns
-- *Aug 2025 – Jan 2026*
+- Progression-aware GNN subtyping on longitudinal MIMIC-IV data, using DTW-attention alignment and phenotype fusion.
+- Beats static K-Means (silhouette 0.41), and the subtypes are validated with Kaplan–Meier survival analysis.
 
 **[📦 Repo](https://github.com/Ankita7033/T2D_USING_K-MEANS)**
-
----
-
-### 🔷 DisasterGuard: AI-Powered Real-Time Disaster Alert System
-
-*Monitors 10 Indian cities for disaster risk in real time, from weather ingestion to shelter assignment in under 500ms.*
-
-`Node.js` `React 18` `Supabase` `PostgreSQL` `HuggingFace` `Leaflet.js` `SSE` `Vercel` `Render` `Tailwind CSS`
-
-<!-- PASTE THE REST OF YOUR EXISTING DisasterGuard SECTION (and everything below it) HERE, UNCHANGED -->
 
 ---
 
@@ -209,31 +194,27 @@ In the last year I went from building applied ML pipelines to writing a hardware
 
 ## Problem Solving and DSA
 
-I practice DSA continuously alongside research and project work, across three platforms. Focus areas: Graphs, DP, Greedy, Trees and Binary Search.
+I practice DSA continuously alongside research and project work, across four platforms. Focus areas: Graphs, DP, Greedy, Trees and Binary Search.
 
 | Platform | Use | Profile |
 |---|---|---|
 | **Codeforces** | Contest practice and rated problem solving | [![Codeforces](https://img.shields.io/badge/Codeforces-AnkitaMaji-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/AnkitaMaji) |
-| **GeeksforGeeks** | Topic-wise DSA practice and interview prep | [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-YOUR_GFG_USERNAME-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/YOUR_GFG_USERNAME/) |
-| **Codolio** | Unified activity tracker across all platforms | [![Codolio](https://img.shields.io/badge/Codolio-YOUR_CODOLIO_USERNAME-6C47FF?style=flat-square)](https://codolio.com/profile/YOUR_CODOLIO_USERNAME) |
+| **LeetCode** | Interview-focused problem solving | [![LeetCode](https://img.shields.io/badge/LeetCode-YOUR_LEETCODE_USERNAME-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/Ankita_Maji/) |
+| **GeeksforGeeks** | Topic-wise DSA practice and interview prep | [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-ankitama5noe-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/ankitama5noe) |
+| **Codolio** | Unified activity tracker across all platforms | [![Codolio](https://img.shields.io/badge/Codolio-Ankita7033-6C47FF?style=flat-square)](https://codolio.com/profile/Ankita7033) |
 
 Codeforces submissions sync to this GitHub account automatically through a pipeline I built (GitHub Actions + submission capture), so DSA work also shows up in the contribution graph and streak below.
 
-<!-- Optional: once you have the numbers, add a line such as:
-**Solved so far:** XXX on Codeforces · XXX on GFG · XXX total on Codolio -->
-
-[Codeforces → GitHub sync repo](ADD-SYNC-REPO-LINK)
+[SolveSync repo](https://github.com/Ankita7033/SolveSync)
 
 ## GitHub Activity
 
 <div align="center">
 
 <img height="170" src="https://streak-stats.demolab.com/?user=Ankita7033&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Ankita7033&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub stats" />
-
-<br>
-
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ankita7033&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+<img height="170" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" />
+<img height="170" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most used languages" />
+<img height="170" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos per language" />
 
 </div>
 
