@@ -64,7 +64,7 @@ In the last year I went from building applied ML pipelines to writing a hardware
 
 | Paper | Novel Contribution | Venue | Status |
 |---|---|---|---|
-| **MOSAIC** | First hardware-counter-profiled userspace scheduler evaluated on disaster-scenario edge workloads; online zero-shot workload classifier via nearest-centroid with EW updates | ICCNCom | ✅ Published · Scopus-indexed |
+| **MOSAIC** | First hardware-counter-profiled userspace scheduler evaluated on disaster-scenario edge workloads; online zero-shot workload classifier via nearest-centroid with EW updates | ICNCCom | ✅ Published · Scopus-indexed |
 | **CADENCE** | Causal drift attribution (CDAG + GNN) with a cost-constrained (CMDP) retraining policy for continually deployed ML systems; preregistered evaluation on a synthetic benchmark, Split-MNIST and Elec2 | ICDT 2026 | ✅ Accepted |
 | **Modality Collapse** | Disentangles training-time feature-scale effects on modality contribution in multimodal learning (synthetic data, CREMA-D, UTD-MHAD) | ICRCIN 2027 | 🔄 Under Review |
 | **Directional Plasticity** | Weight-norm growth vs. update geometry in loss of plasticity, studied under matched step size (permuted/rotated MNIST) | Under review | 🔄 Under Review |
